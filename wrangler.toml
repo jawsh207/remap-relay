@@ -1,0 +1,10 @@
+# Cloudflare Worker settings. Deploy with `npx wrangler deploy` from this folder.
+name = "remap-relay"
+main = "src/resolve.js"
+compatibility_date = "2026-06-01"
+# Serve on <name>.<your-subdomain>.workers.dev. Add a custom domain later in the dashboard.
+workers_dev = true
+
+# Keep no request logs.
+[observability]
+enabled = false

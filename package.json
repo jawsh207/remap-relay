@@ -1,0 +1,13 @@
+{
+  "name": "remap-short-link-relay",
+  "version": "1.0.0",
+  "description": "Turns Google Maps short links into full links for the ReMap app, keeping no logs.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}

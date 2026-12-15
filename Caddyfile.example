@@ -1,0 +1,6 @@
+# Caddy gets and renews the HTTPS certificate on its own.
+# Replace relay.example.org with your domain or free subdomain (DuckDNS, deSEC, ...).
+relay.example.org {
+	# No access log, on purpose.
+	reverse_proxy 127.0.0.1:8080
+}
